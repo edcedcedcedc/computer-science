@@ -632,3 +632,15 @@ Short summary of where am I
 -> on 1st of october 2026 I a had mock interview test for junior swe position, I wasn't selected, perhaps they didn't like my solution approach to some algorithm,
    it was too clumsy but correct, honestly I don't care, I plan to crush algorithms this year and make myself a zero to hero conciously, and I am dead serious.
 
+
+26/11/2026
+
+I was forced to drop databases hw and most of introduction to algorithms homework, because of its irrelevant to me in favour of final project
+which is real time systems and gameplay programming(in Unreal Engine) I am writing an indie p2p multiplayer shooter and plan to release it on Steam, 
+
+I am tired of having no money, its hard for me to continue with this, but I will try to get at least the lessons for both classes done, 
+and partially the homework for both of them...
+
+From Winter/Spring for sure I'll take compilers and graphics, that will be my last two subjects to consider 
+Open Education in Computer Science from Open Source Society University done!
+
